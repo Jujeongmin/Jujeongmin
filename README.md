@@ -8,8 +8,8 @@
 - **YouTube Playables 16종** 출시, 누적 약 **29만 회** 플레이
 - 2026년 GitHub 기여 4,488회
 
-**웹** TypeScript · three.js · React · Pixi.js · Phaser · Rapier · Agent8 Game Server
-**Unity** Unity 6 / 2022 · C# · Photon Fusion 2 · Android IL2CPP
+- **웹** TypeScript · three.js · React · Pixi.js · Phaser · Rapier · Agent8 Game Server
+- **Unity** Unity 6 / 2022 · C# · Photon Fusion 2 · Android IL2CPP
 
 ## 대표 게임
 
